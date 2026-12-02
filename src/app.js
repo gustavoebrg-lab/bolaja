@@ -7,6 +7,7 @@ import { ZONES } from './zones.js';
 import { createService } from './service.js';
 import { createDemoProvider } from './providers/demo.js';
 import { createFootballDataProvider } from './providers/footballData.js';
+import { createSnapshotProvider } from './providers/snapshot.js';
 
 const PUBLIC_DIR = fileURLToPath(new URL('../public/', import.meta.url));
 const TYPES = {
@@ -30,7 +31,9 @@ function publicUrl(req) {
 }
 
 export function buildProvider(config) {
-  return config.provider === 'football-data' ? createFootballDataProvider(config) : createDemoProvider();
+  if (config.provider === 'football-data') return createFootballDataProvider(config);
+  if (config.provider === 'snapshot') return createSnapshotProvider();
+  return createDemoProvider();
 }
 
 export function createApp(config, provider = buildProvider(config)) {

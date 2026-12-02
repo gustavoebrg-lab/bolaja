@@ -1,0 +1,455 @@
+{
+ "capturedAt": "2026-12-02T23:20:00.000Z",
+ "season": "2026",
+ "round": 38,
+ "sources": [
+  "valorfinal.com.br (tabela após a 37ª rodada)",
+  "oficinadanet.com.br e bolavip.com.br (jogos da 38ª rodada)"
+ ],
+ "teams": [
+  {
+   "id": 1,
+   "name": "Flamengo",
+   "short": "Flamengo",
+   "tla": "FLA"
+  },
+  {
+   "id": 2,
+   "name": "Palmeiras",
+   "short": "Palmeiras",
+   "tla": "PAL"
+  },
+  {
+   "id": 3,
+   "name": "Cruzeiro",
+   "short": "Cruzeiro",
+   "tla": "CRU"
+  },
+  {
+   "id": 4,
+   "name": "Fluminense",
+   "short": "Fluminense",
+   "tla": "FLU"
+  },
+  {
+   "id": 5,
+   "name": "Athletico Paranaense",
+   "short": "Athletico-PR",
+   "tla": "CAP"
+  },
+  {
+   "id": 6,
+   "name": "Bahia",
+   "short": "Bahia",
+   "tla": "BAH"
+  },
+  {
+   "id": 7,
+   "name": "Santos",
+   "short": "Santos",
+   "tla": "SAN"
+  },
+  {
+   "id": 8,
+   "name": "Atlético Mineiro",
+   "short": "Atlético-MG",
+   "tla": "CAM"
+  },
+  {
+   "id": 9,
+   "name": "Red Bull Bragantino",
+   "short": "Bragantino",
+   "tla": "RBB"
+  },
+  {
+   "id": 10,
+   "name": "Vasco da Gama",
+   "short": "Vasco",
+   "tla": "VAS"
+  },
+  {
+   "id": 11,
+   "name": "São Paulo",
+   "short": "São Paulo",
+   "tla": "SAO"
+  },
+  {
+   "id": 12,
+   "name": "Coritiba",
+   "short": "Coritiba",
+   "tla": "CFC"
+  },
+  {
+   "id": 13,
+   "name": "Vitória",
+   "short": "Vitória",
+   "tla": "VIT"
+  },
+  {
+   "id": 14,
+   "name": "Corinthians",
+   "short": "Corinthians",
+   "tla": "COR"
+  },
+  {
+   "id": 15,
+   "name": "Mirassol",
+   "short": "Mirassol",
+   "tla": "MIR"
+  },
+  {
+   "id": 16,
+   "name": "Botafogo",
+   "short": "Botafogo",
+   "tla": "BOT"
+  },
+  {
+   "id": 17,
+   "name": "Internacional",
+   "short": "Internacional",
+   "tla": "INT"
+  },
+  {
+   "id": 18,
+   "name": "Grêmio",
+   "short": "Grêmio",
+   "tla": "GRE"
+  },
+  {
+   "id": 19,
+   "name": "Remo",
+   "short": "Remo",
+   "tla": "REM"
+  },
+  {
+   "id": 20,
+   "name": "Chapecoense",
+   "short": "Chapecoense",
+   "tla": "CHA"
+  }
+ ],
+ "standings": [
+  {
+   "teamId": 1,
+   "played": 37,
+   "wins": 24,
+   "draws": 9,
+   "losses": 4,
+   "gf": 76,
+   "ga": 33,
+   "gd": 43,
+   "points": 81
+  },
+  {
+   "teamId": 2,
+   "played": 37,
+   "wins": 21,
+   "draws": 11,
+   "losses": 5,
+   "gf": 64,
+   "ga": 29,
+   "gd": 35,
+   "points": 74
+  },
+  {
+   "teamId": 3,
+   "played": 37,
+   "wins": 21,
+   "draws": 6,
+   "losses": 10,
+   "gf": 60,
+   "ga": 50,
+   "gd": 10,
+   "points": 69
+  },
+  {
+   "teamId": 4,
+   "played": 37,
+   "wins": 18,
+   "draws": 9,
+   "losses": 10,
+   "gf": 57,
+   "ga": 43,
+   "gd": 14,
+   "points": 63
+  },
+  {
+   "teamId": 5,
+   "played": 37,
+   "wins": 16,
+   "draws": 9,
+   "losses": 12,
+   "gf": 56,
+   "ga": 50,
+   "gd": 6,
+   "points": 57
+  },
+  {
+   "teamId": 6,
+   "played": 37,
+   "wins": 15,
+   "draws": 12,
+   "losses": 10,
+   "gf": 52,
+   "ga": 47,
+   "gd": 5,
+   "points": 57
+  },
+  {
+   "teamId": 7,
+   "played": 37,
+   "wins": 14,
+   "draws": 11,
+   "losses": 12,
+   "gf": 54,
+   "ga": 53,
+   "gd": 1,
+   "points": 53
+  },
+  {
+   "teamId": 8,
+   "played": 37,
+   "wins": 14,
+   "draws": 10,
+   "losses": 13,
+   "gf": 45,
+   "ga": 43,
+   "gd": 2,
+   "points": 52
+  },
+  {
+   "teamId": 9,
+   "played": 37,
+   "wins": 14,
+   "draws": 8,
+   "losses": 15,
+   "gf": 46,
+   "ga": 42,
+   "gd": 4,
+   "points": 50
+  },
+  {
+   "teamId": 10,
+   "played": 37,
+   "wins": 14,
+   "draws": 8,
+   "losses": 15,
+   "gf": 49,
+   "ga": 52,
+   "gd": -3,
+   "points": 50
+  },
+  {
+   "teamId": 11,
+   "played": 37,
+   "wins": 13,
+   "draws": 9,
+   "losses": 15,
+   "gf": 43,
+   "ga": 42,
+   "gd": 1,
+   "points": 48
+  },
+  {
+   "teamId": 12,
+   "played": 37,
+   "wins": 12,
+   "draws": 10,
+   "losses": 15,
+   "gf": 43,
+   "ga": 54,
+   "gd": -11,
+   "points": 46
+  },
+  {
+   "teamId": 13,
+   "played": 37,
+   "wins": 12,
+   "draws": 8,
+   "losses": 17,
+   "gf": 44,
+   "ga": 57,
+   "gd": -13,
+   "points": 44
+  },
+  {
+   "teamId": 14,
+   "played": 37,
+   "wins": 11,
+   "draws": 11,
+   "losses": 15,
+   "gf": 44,
+   "ga": 44,
+   "gd": 0,
+   "points": 44
+  },
+  {
+   "teamId": 15,
+   "played": 37,
+   "wins": 11,
+   "draws": 11,
+   "losses": 15,
+   "gf": 42,
+   "ga": 49,
+   "gd": -7,
+   "points": 44
+  },
+  {
+   "teamId": 16,
+   "played": 37,
+   "wins": 11,
+   "draws": 10,
+   "losses": 16,
+   "gf": 48,
+   "ga": 60,
+   "gd": -12,
+   "points": 43
+  },
+  {
+   "teamId": 17,
+   "played": 37,
+   "wins": 10,
+   "draws": 11,
+   "losses": 16,
+   "gf": 42,
+   "ga": 49,
+   "gd": -7,
+   "points": 41
+  },
+  {
+   "teamId": 18,
+   "played": 37,
+   "wins": 10,
+   "draws": 11,
+   "losses": 16,
+   "gf": 41,
+   "ga": 50,
+   "gd": -9,
+   "points": 41
+  },
+  {
+   "teamId": 19,
+   "played": 37,
+   "wins": 7,
+   "draws": 11,
+   "losses": 19,
+   "gf": 42,
+   "ga": 64,
+   "gd": -22,
+   "points": 32
+  },
+  {
+   "teamId": 20,
+   "played": 37,
+   "wins": 5,
+   "draws": 9,
+   "losses": 23,
+   "gf": 37,
+   "ga": 74,
+   "gd": -37,
+   "points": 24
+  }
+ ],
+ "matches": [
+  {
+   "id": 3801,
+   "round": 38,
+   "kickoff": "2026-12-03T00:30:00.000Z",
+   "status": "scheduled",
+   "minute": null,
+   "homeId": 7,
+   "awayId": 16,
+   "score": null
+  },
+  {
+   "id": 3802,
+   "round": 38,
+   "kickoff": "2026-12-03T00:30:00.000Z",
+   "status": "scheduled",
+   "minute": null,
+   "homeId": 3,
+   "awayId": 17,
+   "score": null
+  },
+  {
+   "id": 3803,
+   "round": 38,
+   "kickoff": "2026-12-03T00:30:00.000Z",
+   "status": "scheduled",
+   "minute": null,
+   "homeId": 1,
+   "awayId": 20,
+   "score": null
+  },
+  {
+   "id": 3804,
+   "round": 38,
+   "kickoff": "2026-12-03T00:30:00.000Z",
+   "status": "scheduled",
+   "minute": null,
+   "homeId": 10,
+   "awayId": 13,
+   "score": null
+  },
+  {
+   "id": 3805,
+   "round": 38,
+   "kickoff": "2026-12-03T00:30:00.000Z",
+   "status": "scheduled",
+   "minute": null,
+   "homeId": 2,
+   "awayId": 12,
+   "score": null
+  },
+  {
+   "id": 3806,
+   "round": 38,
+   "kickoff": "2026-12-03T00:30:00.000Z",
+   "status": "scheduled",
+   "minute": null,
+   "homeId": 9,
+   "awayId": 4,
+   "score": null
+  },
+  {
+   "id": 3807,
+   "round": 38,
+   "kickoff": "2026-12-03T00:30:00.000Z",
+   "status": "scheduled",
+   "minute": null,
+   "homeId": 18,
+   "awayId": 15,
+   "score": null
+  },
+  {
+   "id": 3808,
+   "round": 38,
+   "kickoff": "2026-12-03T00:30:00.000Z",
+   "status": "scheduled",
+   "minute": null,
+   "homeId": 5,
+   "awayId": 11,
+   "score": null
+  },
+  {
+   "id": 3809,
+   "round": 38,
+   "kickoff": "2026-12-03T00:30:00.000Z",
+   "status": "scheduled",
+   "minute": null,
+   "homeId": 6,
+   "awayId": 8,
+   "score": null
+  },
+  {
+   "id": 3810,
+   "round": 38,
+   "kickoff": "2026-12-03T00:30:00.000Z",
+   "status": "scheduled",
+   "minute": null,
+   "homeId": 19,
+   "awayId": 14,
+   "score": null
+  }
+ ]
+}

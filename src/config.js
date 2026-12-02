@@ -7,10 +7,10 @@ export function loadConfig(env = process.env) {
   const warnings = [];
   let provider = requested;
   if (requested === 'football-data' && !apiKey) {
-    warnings.push('SCORES_PROVIDER=football-data sem FOOTBALL_DATA_API_KEY: usando dados de demonstração.');
-    provider = 'demo';
+    warnings.push('SCORES_PROVIDER=football-data sem FOOTBALL_DATA_API_KEY: usando o retrato de dados reais (sem placar ao vivo).');
+    provider = 'snapshot';
   }
-  if (!['demo', 'football-data'].includes(provider)) {
+  if (!['demo', 'football-data', 'snapshot'].includes(provider)) {
     warnings.push(`Provedor "${requested}" desconhecido: usando dados de demonstração.`);
     provider = 'demo';
   }
