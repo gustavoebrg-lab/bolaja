@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BolaJá — Brasileirão: jogos, placares e classificação</title>
+  <meta name="description" content="Acompanhe os jogos da rodada do Brasileirão, a classificação e o que cada resultado muda na tabela.">
+  <meta name="theme-color" content="#04122b">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="BolaJá">
+  <meta property="og:title" content="BolaJá — o Brasileirão simples e rápido">
+  <meta property="og:description" content="Jogos da rodada, classificação e o que cada resultado muda na tabela. Direto no celular.">
+  <meta property="og:url" content="%%URL%%/">
+  <meta property="og:image" content="%%URL%%/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BolaJá — o Brasileirão simples e rápido">
+  <meta name="twitter:description" content="Jogos da rodada, classificação e o que cada resultado muda na tabela.">
+  <meta name="twitter:image" content="%%URL%%/img/og.png">
+  <link rel="icon" href="/img/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/theme.js"></script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="/" aria-label="BolaJá — início">
+        <img class="logo logo--claro" src="/img/logo-horizontal-claro.png" alt="" width="192" height="36">
+        <img class="logo logo--escuro" src="/img/logo-horizontal-escuro.png" alt="" width="192" height="36">
+        <span class="sr-only">BolaJá</span>
+      </a>
+      <span id="chip-demo" class="chip-demo" hidden>Demonstração</span>
+      <div class="topbar-actions">
+        <button type="button" class="btn" id="btn-config">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <span>Ajustes</span>
+        </button>
+        <button type="button" class="btn" id="btn-x">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-7.2 8.2L23.3 22h-6.6l-5.2-6.8L5.6 22H2.5l7.7-8.8L1.9 2h6.7l4.7 6.2L18.9 2Zm-1.2 18h1.8L7.5 3.9H5.6L17.7 20Z"/></svg>
+          <span>Textos para o X</span>
+        </button>
+        <button type="button" class="btn btn-primary" id="btn-share">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>
+          <span>Compartilhar</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="banners" class="wrap banners"></div>
+
+  <main id="conteudo" class="wrap" tabindex="-1">
+    <section class="hero" aria-labelledby="titulo-rodada">
+      <div>
+        <p class="eyebrow" id="eyebrow">Brasileirão Série A</p>
+        <h1 id="titulo-rodada">Rodada <span id="rodada-num">—</span></h1>
+        <p class="date" id="rodada-data">&nbsp;</p>
+      </div>
+      <div class="round-nav" role="group" aria-label="Navegar entre rodadas">
+        <button type="button" class="icon-btn" id="rodada-ant" aria-label="Rodada anterior">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m15 5-7 7 7 7"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="rodada-prox" aria-label="Próxima rodada">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </section>
+    <p class="updated" id="atualizacao"><span class="updated-dot" aria-hidden="true"></span><span id="atualizacao-texto">Carregando…</span></p>
+
+    <nav class="sections" aria-label="Seções">
+      <button type="button" class="seg" data-aba="jogos" aria-pressed="true">Jogos</button>
+      <button type="button" class="seg" data-aba="tabela" aria-pressed="false">Classificação</button>
+    </nav>
+
+    <div class="layout">
+      <section id="painel-jogos" class="panel is-active" aria-labelledby="h-jogos">
+        <div class="panel-head">
+          <h2 id="h-jogos">Jogos</h2>
+          <div class="filters" role="group" aria-label="Filtrar jogos" id="filtros"></div>
+        </div>
+        <div id="lista-jogos" aria-busy="true">
+          <div class="skeleton card" aria-hidden="true"></div>
+          <div class="skeleton card" aria-hidden="true"></div>
+          <div class="skeleton card" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section id="painel-tabela" class="panel" aria-labelledby="h-tabela">
+        <div class="panel-head">
+          <h2 id="h-tabela">Classificação</h2>
+          <label class="switch" id="switch-proj" hidden>
+            <input type="checkbox" id="chk-proj">
+            <span>Incluir placares ao vivo</span>
+          </label>
+        </div>
+        <div id="tabela" aria-busy="true"><div class="skeleton table-skel" aria-hidden="true"></div></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap foot">
+    <p id="rodape-fonte"></p>
+    <p>O BolaJá é um projeto independente, sem vínculo com a CBF, clubes ou plataformas de terceiros. Escudos e marcas dos clubes não são usados.</p>
+  </footer>
+
+  <dialog id="dlg-x" aria-labelledby="dlg-x-titulo">
+    <form method="dialog" class="dlg-head">
+      <h2 id="dlg-x-titulo">Textos prontos para o X</h2>
+      <button class="icon-btn" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </form>
+    <p class="dlg-note" id="dlg-x-nota"></p>
+    <ul class="xlist" id="xlist"></ul>
+  </dialog>
+
+  <dialog id="dlg-jogo" aria-label="Detalhes do jogo">
+    <div class="sheet">
+      <form method="dialog" class="sheet-head"><h2>Detalhes do jogo</h2><button class="icon-btn" aria-label="Fechar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button></form>
+      <div id="detalhe"></div>
+    </div>
+  </dialog>
+
+  <dialog id="dlg-config" aria-labelledby="cfg-titulo">
+    <div class="sheet settings">
+      <form method="dialog" class="sheet-head"><h2 id="cfg-titulo">Ajustes</h2><button class="icon-btn" aria-label="Fechar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button></form>
+      <fieldset><legend>Tema</legend><div class="opts">
+        <label class="opt"><input type="radio" name="theme" value="auto"><span>Automático</span></label>
+        <label class="opt"><input type="radio" name="theme" value="claro"><span>Claro</span></label>
+        <label class="opt"><input type="radio" name="theme" value="escuro"><span>Escuro</span></label></div></fieldset>
+      <fieldset><legend>Tamanho do texto</legend><div class="opts">
+        <label class="opt"><input type="radio" name="text" value="normal"><span>Normal</span></label>
+        <label class="opt"><input type="radio" name="text" value="grande"><span>Grande</span></label>
+        <label class="opt"><input type="radio" name="text" value="maior"><span>Maior</span></label></div></fieldset>
+      <fieldset><legend>Leitura</legend>
+        <label class="toggle"><span>Alto contraste</span><input type="checkbox" id="cfg-contrast"></label>
+        <label class="toggle"><span>Reduzir animações</span><input type="checkbox" id="cfg-motion"></label></fieldset>
+      <fieldset><legend>Meus times</legend><div class="teams-pick" id="cfg-times"><p class="dtl-note">Carregando times…</p></div></fieldset>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="sr-live" class="sr-only" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: bolaja
+    runtime: node
+    plan: free
+    buildCommand: npm install && node tools/restore-img.mjs
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SCORES_PROVIDER
+        value: football-data
+      - key: POLL_LIVE_SECONDS
+        value: "30"
+      - key: FOOTBALL_DATA_API_KEY
+        sync: false

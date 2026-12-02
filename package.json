@@ -1,0 +1,15 @@
+{
+  "name": "bolaja",
+  "version": "0.1.0",
+  "description": "Acompanhe o Brasileirão: jogos da rodada, classificação e o que cada resultado muda na tabela.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js",
+    "test": "node --test test/*.test.js",
+    "gen-demo": "node tools/gen-demo.mjs",
+    "build:static": "node tools/build-static.mjs"
+  }
+}
